@@ -44,5 +44,5 @@ Key points we can get from the gps module
 * coordinates
 * heading
 * speed
-* data
+* date
 * time (UTC)
