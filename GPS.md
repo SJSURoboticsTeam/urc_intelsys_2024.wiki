@@ -26,3 +26,5 @@ $GPGSV,1,1,03,04,41,123,,05,05,327,,08,31,107,,0*5D
 ```
 This is the NEMA protocol explained [here](https://www.mouser.com/pdfDocs/u-blox_ZED-F9P-04B_ID.pdf#page=19&zoom=100,78,132)
 
+These are the different [standard messages](https://www.mouser.com/pdfDocs/u-blox_ZED-F9P-04B_ID.pdf#page=24&zoom=100,78,778) being sent over the NEMA protocol
+
