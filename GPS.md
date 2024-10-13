@@ -28,3 +28,5 @@ This is the NEMA protocol explained [here](https://www.mouser.com/pdfDocs/u-blox
 
 These are the different [standard messages](https://www.mouser.com/pdfDocs/u-blox_ZED-F9P-04B_ID.pdf#page=24&zoom=100,78,778) being sent over the NEMA protocol
 
+Among these the [Recommended Minimum Data (RMC)](https://www.mouser.com/pdfDocs/u-blox_ZED-F9P-04B_ID.pdf#page=34&zoom=100,78,770) is a relevant format.
+
