@@ -30,3 +30,10 @@ These are the different [standard messages](https://www.mouser.com/pdfDocs/u-blo
 
 Among these the [Recommended Minimum Data (RMC)](https://www.mouser.com/pdfDocs/u-blox_ZED-F9P-04B_ID.pdf#page=34&zoom=100,78,770) is a relevant format.
 
+```
+$GNRMC,234353.00,A,3720.23627,N,12152.93749,W,2.133,133.32,121024,,,A,V*1E
+```
+
+|$         |GN    |RMC         |,234353.00|,A    |,3720.23627|,N |,12152.93749|,W |,2.133      |,133.32         |,121024 |...|
+|----------|------|------------|----------|------|-----------|---|------------|---|------------|----------------|--------|---|
+|start char|talker|message type|UTC time  |status|latitude   |N/S|longitude   |E/W|speed(knots)|heading(I think)|dd/mm/yy|...|
