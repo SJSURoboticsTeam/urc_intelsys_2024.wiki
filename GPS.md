@@ -24,7 +24,7 @@ $GPGSV,2,1,07,07,66,325,16,09,76,117,13,14,18,215,16,16,14,042,19,1*68
 $GPGSV,2,2,07,20,22,303,37,27,24,070,10,30,41,284,25,1*5F
 $GPGSV,1,1,03,04,41,123,,05,05,327,,08,31,107,,0*5D
 ```
-This is the NEMA protocol explained [here](https://www.mouser.com/pdfDocs/u-blox_ZED-F9P-04B_ID.pdf#page=19&zoom=100,78,132)
+This is the NMEA protocol explained [here](https://www.mouser.com/pdfDocs/u-blox_ZED-F9P-04B_ID.pdf#page=19&zoom=100,78,132)
 
 These are the different [standard messages](https://www.mouser.com/pdfDocs/u-blox_ZED-F9P-04B_ID.pdf#page=24&zoom=100,78,778) being sent over the NEMA protocol
 
